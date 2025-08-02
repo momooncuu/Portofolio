@@ -1,0 +1,36 @@
+
+body {
+    font-family: "Pixelify Sans", sans-serif
+}
+
+section {
+    padding-top: 5rem;
+}
+
+h1 {
+    color: #fff;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+h2 {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+p {
+    color: #fff;
+}
+
+.jumbotron {
+    padding-top: 6rem;
+    background-color: #3B1C32;
+}
+
+#sosmed {
+    background-color: #3B1C32;
+}
+
+.card {
+    background-color: #6a1e55;
+}
